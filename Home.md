@@ -3,8 +3,8 @@ In deze wiki staan mijn aantekeningen van de weekly nerds, een onderdeel van de 
 
 ## Table of contents 🔖 
 * [Dept, Label A - Sketches]()
-* [What makes a good front-end developer?]()
-* [Q2]()
+* [De front-end developer van vandaag](https://github.com/RickGroot/weekly-nerd-2021/wiki/De-Front-End-developer-van-vandaag)
 * [Triple, BIA - Sketches]()
-* [Q3]()
+* [artikel 2]()
 * [Mirabeau, Lifely - Sketches]()
+* [artikel 3]()
