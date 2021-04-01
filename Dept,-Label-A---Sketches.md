@@ -32,4 +32,4 @@ Vanuit label A is er met 2 front-end en 2 back-end devs gewerkt. Daarbij zijn no
 # Wat kan een goede front-end developer?
 Ik vind dat het gebied front-end development in 2 kanten kan worden opgesplitst, de JavaScript kant en de HTML & CSS kant. Een goede front-end developer kan in beide van deze gebieden goed meekomen, en is gespecialiseerd/geïnteresseerd in een van de 2 Front-End kanten. Daarbij kan een goede Front-End developer ook meepraten en beslissingen maken over ontwerpen.  
 
-Ik heb een [artikel](https://rickgroot.github.io/weekly-nerd-2021/front-end-of-today.html) geschreven over dit onderwerp, waar ik dit verder toelicht.
+Ik heb een [artikel](https://rickgroot.github.io/weekly-nerd-2021/front-end-of-today.html) geschreven over dit onderwerp, waar ik de verschillende kanten van front-end development verder toelicht.
