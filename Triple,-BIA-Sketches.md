@@ -1,6 +1,6 @@
-# BIA - Sketches
+# BIA sketches
 
 
 
 
-# Triple - Sketches
+# Triple sketches
