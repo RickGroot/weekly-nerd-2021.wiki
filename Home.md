@@ -4,7 +4,7 @@ In deze wiki staan mijn aantekeningen van de weekly nerds, een onderdeel van de 
 ## Table of contents 🔖 
 * [Dept, Label A - Sketches]()
 * [De front-end developer van vandaag](https://github.com/RickGroot/weekly-nerd-2021/wiki/De-Front-End-developer-van-vandaag)
-* [Triple, BIA - Sketches]()
+* [Triple, BIA - Sketches](https://github.com/RickGroot/weekly-nerd-2021/wiki/Triple,-BIA-Sketches)
 * [Een site is voor iedereen, toch?](https://github.com/RickGroot/weekly-nerd-2021/wiki/Een-site-is-voor-iedereen,-toch%3F)
 * [Mirabeau, Lifely - Sketches]()
 * [artikel 3]()
