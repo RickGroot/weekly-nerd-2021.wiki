@@ -1,5 +1,5 @@
 # BIA sketches
-Presentatie van **Frenna de Wilde**, van bedrijf **Build in Amsterdam**, case study: **Mammut Expedition Baikal**.
+> Presentatie van **Frenna de Wilde**, van bedrijf **Build in Amsterdam**, case study: **Mammut Expedition Baikal**.
 
 ## Wat doet BIA
 BIA maakt vooral commercial websites. Ze zorgen voor zogenaamde "emotional clicks", waardoor de UX verbeterd wordt. Mammut is een outdoors merk uit Zwitserland, en BIA moest daar een website voor maken. Mammut had hele gave content voor op de website, door een recente expeditie. BIA wil de gebruiker deel laten uitmaken van de expeditie, en rondom deze instelling de website in elkaar zetten. Voor dit project waren maar 6 weken, dus het waren stressvolle weken. Met Next.js, Contentful en Vercel is de site in elkaar gezet.
