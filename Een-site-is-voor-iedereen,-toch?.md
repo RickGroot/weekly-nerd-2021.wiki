@@ -3,7 +3,7 @@
 ## Ik weet wat mijn gebruiker doet
 Designen voor iedereen. Het lijkt vrij simpel, maar dat is het niet altijd. Misschien kom je het zelf wel eens tegen, bijvoorbeeld wanneer je maar 1 hand beschikbaar hebt. Als er dan een notificatie binnenkomt is het scherm eigenlijk net wat te groot om erop te kunnen klikken. Gebruikers zijn onvoorspelbaar, niemand gebruikt een device precies waar deze voor is bedoeld. Je kan nooit alle soorten beperkingen opvangen in een goed ontwerp, maar er zijn zeker wel een aantal punten waar veel verbeterd kan worden.
 
-## Beperkingen op het web
+## Beperkingen in, op en om het web
 Er zijn veel verschillende manieren waarop een gebruiker beperkt kan worden, en het is aan het ontwerp om deze dingen op te vangen. Er zijn fysieke en contextuele beperkingen. Fysieke beperkingen zijn bijvoorbeeld kleurenblinden, of mensen die misselijk worden van veel animaties op een website. De contextuele beperkingen hebben te maken met de context waarin een gebruiker zich bevind. Voorbeelden hiervan zijn wanneer de gebruiker maar 1 hand beschikbaar heeft, alleen het toetsenbord kan gebruiken, of geen geluiden kan horen door bijvoorbeeld een luide omgeving.
 
 ## Wees semantisch
@@ -18,4 +18,4 @@ Als je echt wilt weten hoe gebruikers met een site omgaan is het handig om veel 
 Daarnaast is het zelf ook mogelijk om een aantal dingen te testen. Zo kun je heel gemakkelijk zelf een screenreader aanzetten en luisteren naar je site. Ook kan je eens proberen de site te navigeren met alleen een toetsenbord, of met een hand op een mobile device. Op deze manier kom je er bijvoorbeeld achter dat er bepaalde knoppen niet meer goed bruikbaar zijn met 1 hand, of dat linkjes met alleen de tekst "lees meer" niet handig zijn voor blinden.
 
 ## Een site voor iedereen
-Een website die voor iedereen perfect werkt is vrijwel onmogelijk. Er zijn veel verschillende beperkingen en contexten, waardoor het heel moeilijk word om een design te maken wat voor iedereen werkt. Maar dit betekent niet dat er geen aandacht aan moet worden besteed. Er is een grote groep mensen die nu moeilijk gebruik kunnen maken van een site, wat grotendeels opgelost kan worden door kleine aanpassingen zoals hierboven genoemd. Door hier meer aandacht aan te besteden wordt het web al snel gebruiksvriendelijker en kunnen er meer mensen plezier hebben van de web ervaring.
+Een website die voor iedereen perfect werkt is vrijwel onmogelijk. Er zijn veel verschillende beperkingen en contexten, waardoor het heel moeilijk word om een design te maken wat voor iedereen werkt. Maar dit betekent niet dat er geen aandacht aan moet worden besteed. Er is een grote groep mensen die nu moeilijk gebruik kunnen maken van een site, wat grotendeels opgelost kan worden door kleine aanpassingen zoals hierboven genoemd. Door meer naar je gebruikers te kijken en je te laten meenemen door de gebruiker kan er meer aandacht worden besteed en wordt het web al snel gebruiksvriendelijker.
