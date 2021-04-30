@@ -1,5 +1,5 @@
 # Dept sketches
-Presentatie door **Ilayda Küçükosmanoğlu** & **Raymond Korrel** van bedrijf **Dept**.
+> Presentatie door **Ilayda Küçükosmanoğlu** & **Raymond Korrel** van bedrijf **Dept**.
 
 ## Wat doet Dept
 Dept doet veel op het digitale vlak. Ze werken voor bijvoorbeeld unilever, formule-e en andere grote bedrijven, en hebben veel kantoren verspreid over de wereld. Dept gaat op deze manier te werk, DDD -> design -> development -> testing. Er wordt component based gewerkt. Op deze manier is het makkelijk om snel verschillende delen opnieuw te gebruiken.
