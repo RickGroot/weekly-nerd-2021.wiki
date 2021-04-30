@@ -22,5 +22,6 @@ Soms kom je complexe situaties tegen binnen dit werkveld. Lees de documentatie. 
 ## Z-index
 Het gebruik van z-index is ingewikkeld. Wanneer je te veel z-index gebruikt wordt alles onoverzichtelijk. Dit is gemakkelijk toe te passen met CSS variabelen. Hierin is het mogelijk om verschillende variabelen te definiëren die alleen een z-index bevatten. Op deze manier blijft alles overzichtelijk en is het makkelijker om alles op een eigen laag te zetten. Ook is het super makkelijk om aan te passen, omdat je het bijvoorbeeld in een eigen `z-indexes.css` kan zetten. Hier is meer informatie [over de z-index approach](https://medium.com/hackernoon/my-approach-to-using-z-index-eca67feb079c).
 
+***
 # Hoe zit het met inclusive design op websites?
 Inclusive design is iets waar meer aandacht voor moet komen binnen dit vakgebied. Er zijn veel websites die bijvoorbeeld niet bruikbaar zijn met alleen een toetsenbord, of minder toegankelijk zijn met 1 hand op mobiel. Door vanaf het begin van je website op bepaalde onderwerpen te letten is het vrij makkelijk om je website inclusiever te maken. Over het inclusiever maken van een website heb ik ook een [artikel]() geschreven wat hier dieper op in gaat.
