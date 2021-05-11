@@ -24,4 +24,4 @@ Het gebruik van z-index is ingewikkeld. Wanneer je te veel z-index gebruikt word
 
 ***
 # Hoe zit het met inclusive design op websites?
-Inclusive design is iets waar meer aandacht voor moet komen binnen dit vakgebied. Er zijn veel websites die bijvoorbeeld niet bruikbaar zijn met alleen een toetsenbord, of minder toegankelijk zijn met 1 hand op mobiel. Door vanaf het begin van je website op bepaalde onderwerpen te letten is het vrij makkelijk om je website inclusiever te maken. Over het inclusiever maken van een website heb ik ook een [artikel]() geschreven wat hier dieper op in gaat.
+Inclusive design is iets waar meer aandacht voor moet komen binnen dit vakgebied. Er zijn veel websites die bijvoorbeeld niet bruikbaar zijn met alleen een toetsenbord, of minder toegankelijk zijn met 1 hand op mobiel. Door vanaf het begin van je website op bepaalde onderwerpen te letten is het vrij makkelijk om je website inclusiever te maken. Over het inclusiever maken van een website heb ik ook een [artikel](https://rickgroot.github.io/weekly-nerd-2021/accessibility.html) geschreven wat hier dieper op in gaat.
