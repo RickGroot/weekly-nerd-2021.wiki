@@ -21,7 +21,7 @@ Ik heb een [artikel](https://rickgroot.github.io/weekly-nerd-2021/front-end-of-t
 ### Hoe zit het met inclusive design op websites? 🖱️ 
 Inclusive design is iets waar meer aandacht voor moet komen binnen dit vakgebied. Er zijn veel websites die bijvoorbeeld niet bruikbaar zijn met alleen een toetsenbord, of minder toegankelijk zijn met 1 hand op mobiel. Door vanaf het begin van je website op bepaalde onderwerpen te letten is het vrij makkelijk om je website inclusiever te maken. Over het inclusiever maken van een website heb ik ook een [artikel](https://rickgroot.github.io/weekly-nerd-2021/accessibility.html) geschreven wat hier dieper op in gaat.
 
-### Wat maakte indruk?
+### Wat maakte indruk? 🤯 
 Tijdens deze minor zijn er heel veel nieuwe dingen uitgelegd en ik heb veel geleerd van de verschillende vakken, maakt wat maakte er nou écht indruk? De afgelopen vakken waren allemaal heel interessant, en ik heb veel geleerd van servers opzetten, code structureren en opsplitsen, semantisch programmeren etc.  
 
 Wat er het meest uitsprong zijn denk ik wel de mogelijkheden van CSS. Er zijn heel veel CSS selectoren en pseudo classes waar ik nooit van heb gehoord en tijdens deze projecten wel veel heb gebruikt. Door deze bevindingen heb ik geen JavaScript meer nodig voor bepaalde dingen waarvan ik eerst dacht dat ik dat wel nodig had, en kan ik met veel minder classes en ID's toch nog een pagina stylen. Ook heb ik veel properties geleerd zoals gradients, clip paths, filters etc.
