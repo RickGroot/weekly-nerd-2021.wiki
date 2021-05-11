@@ -5,6 +5,10 @@ HTML en CSS worden altijd gebruikt bij het bouwen van een website. Met HTML is a
 ## Drop shadow
 Wanneer je werkt met een afbeelding met transparante achtergrond is het mogelijk om een drop shadow te gebruiken. De meeste mensen gebruiken de meest voor de hand liggende optie, de box-shadow. Wanneer je drop-shadow gebruikt krijgt de afbeelding een schaduw rondom het échte object, zoals hierboven staat geïllustreerd. De rechter afbeelding maakt hier gebruik van deze property: `filter: drop-shadow(2px 4px 8px #585858);`
 
+## Typing animation
+Door CSS animaties te gebruiken is heet heel makkelijk om een typ effect te creëren. Je kan een element een animatie meegeven wat wordt uitgevoert in een aantal steps. Door deze manier kan je per letter iets laten verschijnen waardoor het lijkt alsof het wordt getypt.
+![css](https://github.com/RickGroot/weekly-nerd-2021/blob/main/img/tips/typing.png?raw=true)
+
 ## Smooth scrolling
 In CSS is een nieuwe property genaamd scroll-behaviour. Door `scroll-behavior: smooth;` te gebruiken op het html element gaat het automatisch scrollen op een soepele manier. Wanneer je dit toevoegt op een link die verwijst naar een kopje verderop de pagina, gaat het scrollen op een soepele manier in plaats van een instant verandering. Deze functionaliteit is nog vrij nieuw en is helaas nog niet ondersteund op safari.
 
